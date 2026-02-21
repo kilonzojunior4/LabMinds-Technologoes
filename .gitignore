@@ -1,0 +1,37 @@
+# Local configuration
+wp-config.php
+wp-config-local.php
+.env
+
+# Uploads
+wp-content/uploads/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/backup/
+
+# Cache and logs
+wp-content/cache/
+*.log
+error_log
+
+# IDE / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database exports
+*.sql
+*.sql.gz
+*.bak
+*.zip
+*.tar
+*.tar.gz
+
+# Node modules (if you use them)
+node_modules/
+
+# Composer
+vendor/
